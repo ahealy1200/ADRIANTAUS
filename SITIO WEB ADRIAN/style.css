@@ -1,0 +1,88 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background: #fff;
+  color: #333;
+}
+
+.topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #000;
+  color: #fff;
+  padding: 10px 20px;
+}
+
+.topbar img.logo {
+  width: 60px;
+}
+
+.topbar nav a {
+  margin-left: 15px;
+  color: #fff;
+  text-decoration: none;
+}
+
+.topbar nav a.call {
+  background: orange;
+  color: black;
+  padding: 5px 10px;
+  border-radius: 5px;
+}
+
+.hero {
+  display: flex;
+  flex-wrap: wrap;
+  padding: 20px;
+  max-width: 1000px;
+  margin: auto;
+}
+
+.hero-text {
+  flex: 1;
+  min-width: 250px;
+  padding: 10px;
+}
+
+.hero-text h2 {
+  font-size: 2rem;
+  margin-bottom: 10px;
+}
+
+.hero-text .button {
+  display: inline-block;
+  margin-right: 10px;
+  background: orange;
+  color: black;
+  padding: 10px 15px;
+  text-decoration: none;
+  border-radius: 5px;
+}
+
+.hero-text .button-outline {
+  display: inline-block;
+  margin-right: 10px;
+  border: 1px solid #333;
+  color: #333;
+  padding: 10px 15px;
+  text-decoration: none;
+  border-radius: 5px;
+}
+
+.hero-text ul {
+  margin-top: 15px;
+  list-style: none;
+  padding: 0;
+}
+
+.hero-image {
+  flex: 1;
+  min-width: 250px;
+  padding: 10px;
+}
+
+.hero-image img {
+  width: 100%;
+  border-radius: 10px;
+}
